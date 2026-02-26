@@ -1,0 +1,46 @@
+{
+  "theme": {
+    "accentHex": "#2F3A34",
+    "mutedHex": "#6B7280",
+    "lineHex": "#E5E7EB"
+  },
+  "page": {
+    "size": "LETTER",
+    "marginX": 44,
+    "marginTop": 36,
+    "marginBottom": 38
+  },
+  "sizes": {
+    "name": 19,
+    "headline": 11.5,
+    "body": 10.2,
+    "section": 10.8,
+    "small": 9.2
+  },
+  "leading": {
+    "body": 12.2,
+    "small": 11.2,
+    "section": 14.0
+  },
+  "spacing": {
+    "afterHeader": 12,
+    "afterSectionTitle": 7,
+    "afterRoleHeader": 3,
+    "betweenRoles": 8,
+    "betweenBullets": 2.5
+  },
+  "limits": {
+    "maxPages": 2,
+    "maxBulletsPerRole": 5,
+    "maxBulletsPerProject": 2,
+    "maxSkillsChips": 14,
+    "maxSummaryLines": 4
+  },
+  "chips": {
+    "height": 14,
+    "padX": 6,
+    "gap": 4,
+    "radius": 7
+  }
+}
+

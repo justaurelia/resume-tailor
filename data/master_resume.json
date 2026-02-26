@@ -1,0 +1,226 @@
+{
+  "contact": {
+    "name": "Aurelia Azarmi",
+    "location": "Danville, CA",
+    "email": "aurelia.azarmi@gmail.com",
+    "phone": "+1(925) 915-2274",
+    "linkedin": "https://www.linkedin.com/in/aurelia-azarmi",
+    "portfolio": "https://www.aureliaazarmi.com"
+  },
+
+  "core_skills_bank": [
+
+    { "name": "Product strategy, roadmap definition & prioritization", "tags": ["pm"] },
+    { "name": "Requirements writing, user stories & acceptance criteria", "tags": ["pm"] },
+    { "name": "Customer discovery & stakeholder alignment", "tags": ["pm","customer"] },
+    { "name": "Cross-functional collaboration (Product, Engineering, GTM)", "tags": ["pm","customer"] },
+
+    { "name": "Enterprise integrations & REST API design", "tags": ["cse","integrations","architecture"] },
+    { "name": "Solution architecture (SaaS & cloud-based systems)", "tags": ["cse","architecture"] },
+    { "name": "Self-hosted / on-premise product", "tags": ["cse","architecture","ops"] },
+    { "name": "Technical troubleshooting & cross-stack debugging", "tags": ["cse","ops"] },
+    { "name": "Customer onboarding, workshops & technical enablement", "tags": ["cse","customer"] },
+
+    { "name": "Retrieval-Augmented Generation (RAG) systems", "tags": ["ai","architecture"] },
+    { "name": "LLM workflows, prompt orchestration & guardrails", "tags": ["ai"] },
+    { "name": "Vector similarity & semantic retrieval concepts", "tags": ["ai","analytics"] },
+    { "name": "AI evaluation logic & probability scoring", "tags": ["ai","analytics"] },
+
+    { "name": "React / TypeScript frontend development", "tags": ["react"] },
+    { "name": "Python (automation, data analysis)", "tags": ["ai"] },
+
+    { "name": "SQL databases (MySQL, PostgreSQL / Supabase)", "tags": ["architecture","analytics"] },
+    { "name": "NoSQL systems (Elasticsearch)", "tags": ["architecture","analytics"] },
+    { "name": "Structured querying & data extraction (SQL)", "tags": ["analytics"] },
+    { "name": "Search & indexing concepts (Elasticsearch)", "tags": ["architecture"] },
+
+    { "name": "AWS fundamentals & cloud deployment basics", "tags": ["aws"] },
+    { "name": "Docker", "tags": ["cse","ops"] },
+    { "name": "Unix/Linux systems", "tags": ["cse","ops"] },
+    { "name": "AWS / cloud / cloud provider", "tags": ["aws","architecture"] },
+    { "name": "GitHub", "tags": ["cse","integrations"] },
+    { "name": "Data modeling & workflow system design", "tags": ["architecture"] },
+    { "name": "Observability mindset (logs, diagnostics, issue tracing)", "tags": ["ops"] },
+    { "name": "Analytics & instrumentation design", "tags": ["analytics","pm"] }
+
+  ],
+
+  "experience": [
+    {
+      "name": "LiveLiveLove (AI-guided journaling / memoir)",
+      "title": "Founder - Product Manager",
+      "dates": "12/2025 – Present",
+      "location": "Remote",
+      "bullets": [
+        { "text": "Designed and launched an AI-guided writing platform structured around weekly workflows and guided prompts.", "tags": ["pm", "saas", "ai"] },
+        { "text": "Defined product requirements, user journeys, and structured content flows to reduce cognitive friction in long-form writing.", "tags": ["pm"] },
+        { "text": "Owned end-to-end product lifecycle from concept to live beta, including scope definition and iteration.", "tags": ["pm"] },
+        { "text": "Implemented LLM-driven structured workflows for guided long-form content generation.", "tags": ["ai"] },
+        { "text": "Designed prompt orchestration logic to ensure consistent tone and narrative continuity.", "tags": ["ai"] },
+        { "text": "Built AI-assisted editing flows to help users refine and restructure personal stories.", "tags": ["ai"] },
+        { "text": "Implemented guardrails to reduce hallucination and maintain user-authored ownership of content.", "tags": ["ai"] },
+        { "text": "Integrated OpenAI APIs with structured frontend workflows for controlled generation.", "tags": ["ai", "integrations"] },
+        { "text": "Architected frontend in React/TypeScript with modular component structure.", "tags": ["react", "architecture"] },
+        { "text": "Designed structured data models to store long-form narrative content safely.", "tags": ["architecture"] },
+        { "text": "Implemented API integrations between frontend and AI backend services.", "tags": ["integrations", "architecture"] },
+        { "text": "Handled API request/response debugging across layers.", "tags": ["ops", "integrations"] },
+        { "text": "Designed instrumentation to measure engagement across multi-week guided workflows.", "tags": ["analytics", "pm"] },
+        { "text": "Defined key user events to track session engagement and writing progression.", "tags": ["analytics"] },
+        { "text": "Analyzed beta feedback and iterated on prompt structure to improve clarity and usability.", "tags": ["pm", "ai"] },
+        { "text": "Diagnosed edge-case issues in AI responses and refined system prompts accordingly.", "tags": ["ai", "ops"] },
+        { "text": "Gathered qualitative user feedback and translated insights into structured product improvements.", "tags": ["pm", "customer"] },
+        { "text": "Structured onboarding guidance to improve adoption and reduce early-session drop-off.", "tags": ["pm", "customer"] },
+        { "text": "Built extensible architecture to support multilingual and export-ready content workflows.", "tags": ["architecture", "saas"] }
+      ]
+    },
+    {
+      "company": "Jucosa (Bakery Management Platform SaaS)",
+      "title": "Founder - Product Manager",
+      "dates": "01/2023 – Present",
+      "location": "Remote",
+      "bullets": [
+        { "text": "Built and deployed an API-driven SaaS platform integrating AI capabilities with structured backend services.", "tags": ["saas","ai","architecture"], "variant_group": "saas_build", "strength": 0.95 },
+        { "text": "Designed multi-tenant data models supporting configurable product logic and cost workflows.", "tags": ["architecture"], "variant_group": "architecture_design", "strength": 0.9 },
+        { "text": "Implemented REST APIs and handled request/response debugging across layers.", "tags": ["integrations","ops"], "variant_group": "api_debugging", "strength": 0.9 },
+        { "text": "Diagnosed production issues across frontend and backend systems.", "tags": ["ops"], "variant_group": "debugging", "strength": 0.9 },
+        { "text": "Owned product lifecycle from concept to beta launch.", "tags": ["pm"], "variant_group": "product_lifecycle", "strength": 0.9 },
+        { "text": "Defined roadmap priorities balancing feasibility and user value.", "tags": ["pm"], "variant_group": "roadmap", "strength": 0.85 },
+        { "text": "Designed guardrails to reduce hallucination risk in AI-generated outputs.", "tags": ["ai"], "variant_group": "ai_guardrails", "strength": 0.85 },
+        { "text": "Structured analytics thinking to evaluate operational efficiency.", "tags": ["analytics","pm"], "variant_group": "analytics", "strength": 0.8 },
+        { "text": "Designed pricing and cost simulation tools to evaluate margin before launch.", "tags": ["pm","analytics"], "variant_group": "pricing", "strength": 0.85 },
+        { "text": "Built reusable React/TypeScript frontend components.", "tags": ["react"], "variant_group": "frontend", "strength": 0.85 },
+        { "text": "Managed cloud configuration using AWS.", "tags": ["aws"], "variant_group": "cloud", "strength": 0.8 },
+        { "text": "Designed structured workflow engine for multi-step guided experiences.", "tags": ["architecture"], "variant_group": "workflow_design", "strength": 0.85 },
+        { "text": "Collaborated with distributed developers using milestone-based execution.", "tags": ["pm","leadership"], "variant_group": "coordination", "strength": 0.8 },
+        { "text": "Improved system reliability through structured logging and issue tracing.", "tags": ["ops"], "variant_group": "observability", "strength": 0.8 }
+      ]
+    },
+    {
+        "company": "Rendez-vous French Pastry",
+        "title": "Bakery Owner",
+        "dates": "03/2021 – 12/2022",
+        "location": "California, USA",
+        "bullets": [
+          { "text": "Founded and operated a French pastry bakery managing daily production, procurement, and operational workflows.", "tags": ["leadership","ops"], "variant_group": "business_ownership", "strength": 0.9 },
+          { "text": "Designed daily production planning balancing demand variability, labor capacity, and ingredient constraints.", "tags": ["ops","pm"], "variant_group": "production_planning", "strength": 0.9 },
+          { "text": "Managed end-to-end inventory forecasting and supplier coordination to prevent stockouts and waste.", "tags": ["ops"], "variant_group": "inventory_management", "strength": 0.9 },
+          { "text": "Implemented cost control practices to maintain margin under fluctuating raw material prices.", "tags": ["analytics","ops"], "variant_group": "cost_control", "strength": 0.9 },
+          { "text": "Analyzed product-level profitability to guide pricing and product portfolio decisions.", "tags": ["analytics","pm"], "variant_group": "pricing_strategy", "strength": 0.9 },
+          { "text": "Structured operational workflows to reduce manual errors and improve production efficiency.", "tags": ["ops"], "variant_group": "process_optimization", "strength": 0.85 },
+          { "text": "Identified limitations of spreadsheet-based planning systems, defining requirements for a scalable SaaS alternative.", "tags": ["pm","saas"], "variant_group": "problem_identification", "strength": 0.95 },
+          { "text": "Balanced procurement strategy with demand forecasting to minimize waste and maximize freshness.", "tags": ["ops"], "variant_group": "supply_chain", "strength": 0.85 },
+          { "text": "Coordinated team schedules and task assignments to ensure production continuity.", "tags": ["leadership","ops"], "variant_group": "team_management", "strength": 0.85 },
+          { "text": "Maintained quality control standards across high-volume daily production cycles.", "tags": ["ops"], "variant_group": "quality_control", "strength": 0.8 },
+          { "text": "Translated operational pain points into structured system requirements that later informed product development.", "tags": ["pm","saas"], "variant_group": "product_origin", "strength": 0.95 },
+          { "text": "Monitored financial performance metrics including cost of goods sold and gross margin.", "tags": ["analytics"], "variant_group": "financial_analysis", "strength": 0.9 },
+          { "text": "Managed customer demand variability including seasonal spikes and custom orders.", "tags": ["ops","customer"], "variant_group": "demand_management", "strength": 0.85 },
+          { "text": "Improved operational visibility by structuring daily production tracking processes.", "tags": ["analytics","ops"], "variant_group": "operational_visibility", "strength": 0.85 },
+          { "text": "Led small-team operations while maintaining direct involvement in production execution.", "tags": ["leadership"], "variant_group": "hands_on_leadership", "strength": 0.8 }
+        ]
+    },
+    {
+      "company": "Axway",
+      "title": "Product Expert / Pre-sales",
+      "dates": "10/2014 – 01/2021",
+      "location": "Paris, France",
+      "bullets": [
+        { "text": "Led enterprise technical discovery sessions defining integration architecture.", "tags": ["cse","customer"], "variant_group": "discovery", "strength": 0.95 },
+        { "text": "Deployed integration platforms across on-prem and cloud environments.", "tags": ["cse","integrations"], "variant_group": "deployment", "strength": 0.95 },
+        { "text": "Troubleshot complex production integration failures.", "tags": ["ops","cse"], "variant_group": "debugging", "strength": 0.95 },
+        { "text": "Acted as technical bridge between customer teams and product teams.", "tags": ["customer"], "variant_group": "liaison", "strength": 0.95 },
+        { "text": "Translated business requirements into structured implementation plans.", "tags": ["pm"], "variant_group": "requirements", "strength": 0.9 },
+        { "text": "Delivered workshops and onboarding sessions to accelerate adoption.", "tags": ["customer"], "variant_group": "enablement", "strength": 0.9 },
+        { "text": "Validated feasibility through proof-of-concept implementations.", "tags": ["cse"], "variant_group": "poc", "strength": 0.85 },
+        { "text": "Influenced product roadmap through field insights.", "tags": ["pm"], "variant_group": "roadmap", "strength": 0.85 },
+        { "text": "Provided architectural guidance ensuring secure integrations.", "tags": ["architecture"], "variant_group": "security", "strength": 0.85 },
+        { "text": "Managed multi-stakeholder technical discussions.", "tags": ["leadership"], "variant_group": "stakeholder_alignment", "strength": 0.5 },
+        { "text": "Reduced deployment risk through structured validation.", "tags": ["ops"], "variant_group": "risk", "strength": 0.8 },
+        { "text": "Documented integration patterns for reuse.", "tags": ["architecture"], "variant_group": "documentation", "strength": 0.8 },
+        { "text": "Configured secure API gateways for enterprise environments.", "tags": ["integrations"], "variant_group": "deployment", "strength": 0.85 },
+        { "text": "Supported enterprise accounts during post-go-live stabilization.", "tags": ["customer","ops"], "variant_group": "delivery", "strength": 0.85 }
+      ]
+    },
+    {
+      "company": "Sopra Banking Software",
+      "title": "Professional Services Consultant / Pre-sales",
+      "dates": "03/2008 – 09/2014",
+      "location": "Paris, France",
+      "bullets": [
+        { "text": "Delivered enterprise banking software implementations in regulated environments.", "tags": ["cse"], "variant_group": "delivery", "strength": 0.9 },
+        { "text": "Translated regulatory requirements into structured system specifications.", "tags": ["pm"], "variant_group": "requirements", "strength": 0.9 },
+        { "text": "Collaborated with offshore engineering teams to deliver new product modules.", "tags": ["pm","integrations"], "variant_group": "offshore_coordination", "strength": 0.85 },
+        { "text": "Managed multi-timezone rollout validation cycles.", "tags": ["leadership"], "variant_group": "coordination", "strength": 0.8 },
+        { "text": "Diagnosed production defects and proposed remediation plans.", "tags": ["ops"], "variant_group": "debugging", "strength": 0.85 },
+        { "text": "Aligned implementation plans with customer infrastructure constraints.", "tags": ["architecture"], "variant_group": "architecture_design", "strength": 0.85 },
+        { "text": "Coordinated between business stakeholders and engineering teams.", "tags": ["customer"], "variant_group": "liaison", "strength": 0.85 },
+        { "text": "Supported UAT cycles and validation testing phases.", "tags": ["ops"], "variant_group": "testing", "strength": 0.8 },
+        { "text": "Delivered documentation supporting long-term system maintenance.", "tags": ["architecture"], "variant_group": "documentation", "strength": 0.8 },
+        { "text": "Ensured deployment compliance with financial regulatory requirements.", "tags": ["architecture"], "variant_group": "security", "strength": 0.85 },
+        { "text": "Contributed to implementation of a core Payment Engine handling regulated financial transaction workflows.", "tags": ["fintech","architecture","integrations"], "variant_group": "payment_engine", "strength": 0.95 },
+        { "text": "Worked on highly regulated payment processing flows requiring strict validation and compliance alignment.", "tags": ["fintech","architecture","security"], "variant_group": "payment_engine", "strength": 0.9 },
+        { "text": "Aligned system configuration with regulatory and audit constraints in banking environments.", "tags": ["fintech","architecture"], "variant_group": "compliance", "strength": 0.9 },
+        { "text": "Supported deployment of mission-critical transaction workflows with zero-tolerance error expectations.", "tags": ["ops","fintech"], "variant_group": "production_reliability", "strength": 0.9 }
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Resume Tailor – RAG-Based Resume Optimization Engine",
+      "tags": ["ai", "architecture", "saas"],
+      "bullets": [
+        { "text": "Designed a Retrieval-Augmented Generation (RAG) system to tailor resumes based on job descriptions.", "tags": ["ai","architecture"] },
+        { "text": "Implemented TF-IDF and similarity scoring to evaluate job fit and compute probability of success.", "tags": ["ai","analytics"] },
+        { "text": "Built structured master resume database enabling dynamic bullet selection by semantic alignment.", "tags": ["architecture","pm"] },
+        { "text": "Implemented vector-based similarity logic to match job requirements against experience corpus.", "tags": ["ai","architecture"] },
+        { "text": "Designed evaluation layer classifying opportunities as Apply / Maybe / Skip.", "tags": ["pm","analytics"] },
+        { "text": "Integrated TypeScript frontend with Python-based resume generation pipeline.", "tags": ["integrations","architecture"] },
+        { "text": "Automated PDF resume generation using structured content transformation.", "tags": ["architecture"] },
+        { "text": "Implemented keyword gap detection to identify missing skills from job descriptions.", "tags": ["analytics"] }
+      ]
+    },
+    {
+      "name": "Bakery Operations Analysis (Independent Project)",
+      "tags": ["analytics", "ops", "pm"],
+      "bullets": [
+        { "text": "Conducted structured analysis of production, ingredient costs, and margin variability within a small-scale bakery operation.", "tags": ["analytics","ops"] },
+        { "text": "Modeled cost-of-goods and labor impact to identify inefficiencies in spreadsheet-based planning.", "tags": ["analytics"] },
+        { "text": "Identified operational bottlenecks leading to margin leakage and manual planning risk.", "tags": ["ops","analytics"] },
+        { "text": "Translated operational findings into system-level requirements for a SaaS production planning platform.", "tags": ["pm","saas"] },
+        { "text": "Used data-driven insights to define product roadmap for Jucosa bakery management platform.", "tags": ["pm"] }
+      ]
+    }
+  ],
+
+  "education": [
+    "Master Degree in Computer Science (Engineer) — Polytech’ Sorbonne, Paris, France — 08/2008"
+  ],
+
+  "certifications": [
+    "Product Marketing (Product School) — 01/2025",
+    "AI prototyping (Product School) — 12/2025",
+    "Advanced AI Agents(Product School) — 11/2025",
+    "Artificial Intelligence for Product Certification (Product School) — 09/2025",
+    "Product Management (Product School) — 08/2025",
+    "Professional Certificate in Machine Learning and Artificial Intelligence (UC Berkeley Executive Education) — 05/2024",
+    "AWS Certified Solutions Architect – Associate — 07/2023"
+  ],
+
+  "memberships_volunteering": [
+    "Techwomen Cultural Mentor — since 2023",
+    "Green Valley Elementary School Site Council — ELL Committee & Secretary — since 2022"
+  ],
+
+  "languages": [
+    "French (Native)",
+    "English (Fluent)",
+    "Korean (Beginner)"
+  ],
+
+  "locks": {
+    "do_not_invent_metrics": true,
+    "do_not_invent_employers": true,
+    "do_not_invent_degrees": true,
+    "portfolio_must_be_included": true
+  }
+}

@@ -1,0 +1,65 @@
+{
+    "weights": {
+      "stage": 0.15,
+      "remote": 0.12,
+      "role_type": 0.18,
+      "domain": 0.10,
+      "tech_stack": 0.10,
+      "compensation": 0.10,
+      "visa_sponsorship": 0.05,
+      "travel": 0.05,
+      "culture_values": 0.10,
+      "schedule": 0.05
+    },
+  
+    "preferences": {
+      "stage": {
+        "prefer": ["early-stage", "startup", "series-a", "series-b"],
+        "avoid": ["very-large-enterprise", "government"]
+      },
+  
+      "remote": {
+        "prefer": ["remote", "hybrid"],
+        "avoid": ["onsite-only"]
+      },
+  
+      "role_type": {
+        "prefer": ["forward deployed", "applied customer", "technical product", "customer engineer", "solutions"],
+        "avoid": ["pure sales", "quota", "only presales"]
+      },
+  
+      "domain": {
+        "prefer": ["ai", "developer tools", "devtools", "saas", "workflow automation", "platform"],
+        "avoid": ["adtech gambling", "adult"]
+      },
+  
+      "tech_stack": {
+        "prefer": ["api", "integrations", "aws", "sql", "postgres", "supabase", "elasticsearch", "llm", "rag", "ci/cd", "github"],
+        "avoid": ["php-only", "legacy mainframe"]
+      },
+  
+      "compensation": {
+        "min_base_usd": 120000
+      },
+  
+      "visa_sponsorship": {
+        "prefer": ["no sponsorship required", "authorized to work"],
+        "avoid": ["must sponsor", "cannot sponsor"]
+      },
+  
+      "travel": {
+        "prefer": ["low travel", "up to 20%"],
+        "avoid": ["50%", "75%", "extensive travel"]
+      },
+  
+      "culture_values": {
+        "prefer": ["learning", "collaborative", "impact", "ownership", "fast-paced"],
+        "avoid": ["bureaucratic", "political"]
+      },
+  
+      "schedule": {
+        "prefer": ["flexible"],
+        "avoid": ["night shift", "on-call heavy"]
+      }
+    }
+  }

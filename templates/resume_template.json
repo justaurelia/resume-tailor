@@ -1,0 +1,177 @@
+{
+  "static": {
+    "name": "Aurelia Azarmi",
+    "contact": {
+      "name": "Aurelia Azarmi",
+      "location": "Danville, CA",
+      "email": "aurelia.azarmi@gmail.com",
+      "phone": "+1(925) 915-2274",
+      "linkedin": "https://www.linkedin.com/in/aurelia-azarmi",
+      "portfolio": "https://www.aureliaazarmi.com"
+    },
+    "education": [
+      "Master Degree in Computer Science (Engineer) \u2014 Polytech\u2019 Sorbonne, Paris, France \u2014 08/2008"
+    ],
+    "certifications": [
+      "Product Marketing (Product School) \u2014 01/2025",
+      "AI prototyping (Product School) \u2014 12/2025",
+      "Advanced AI Agents(Product School) \u2014 11/2025",
+      "Artificial Intelligence for Product Certification (Product School) \u2014 09/2025",
+      "Product Management (Product School) \u2014 08/2025",
+      "Professional Certificate in Machine Learning and Artificial Intelligence (UC Berkeley Executive Education) \u2014 05/2024",
+      "AWS Certified Solutions Architect \u2013 Associate \u2014 07/2023"
+    ],
+    "memberships": [
+      "Techwomen Cultural Mentor \u2014 since 2023",
+      "Green Valley Elementary School Site Council \u2014 ELL Committee & Secretary \u2014 since 2022"
+    ]
+  },
+  "experience": [
+    {
+      "company": "LiveLiveLove (AI-guided journaling / memoir)",
+      "title": "Founder - Product Manager",
+      "dates": "12/2025 \u2013 Present",
+      "location": "Remote",
+      "bullets": [
+        "Designed and launched an AI-guided writing platform structured around weekly workflows and guided prompts.",
+        "Defined product requirements, user journeys, and structured content flows to reduce cognitive friction in long-form writing.",
+        "Owned end-to-end product lifecycle from concept to live beta, including scope definition and iteration.",
+        "Implemented LLM-driven structured workflows for guided long-form content generation.",
+        "Designed prompt orchestration logic to ensure consistent tone and narrative continuity.",
+        "Built AI-assisted editing flows to help users refine and restructure personal stories.",
+        "Implemented guardrails to reduce hallucination and maintain user-authored ownership of content.",
+        "Integrated OpenAI APIs with structured frontend workflows for controlled generation.",
+        "Architected frontend in React/TypeScript with modular component structure.",
+        "Designed structured data models to store long-form narrative content safely.",
+        "Implemented API integrations between frontend and AI backend services.",
+        "Handled API request/response debugging across layers.",
+        "Designed instrumentation to measure engagement across multi-week guided workflows.",
+        "Defined key user events to track session engagement and writing progression.",
+        "Analyzed beta feedback and iterated on prompt structure to improve clarity and usability.",
+        "Diagnosed edge-case issues in AI responses and refined system prompts accordingly.",
+        "Gathered qualitative user feedback and translated insights into structured product improvements.",
+        "Structured onboarding guidance to improve adoption and reduce early-session drop-off.",
+        "Built extensible architecture to support multilingual and export-ready content workflows."
+      ]
+    },
+    {
+      "company": "Jucosa (Bakery Management Platform SaaS)",
+      "title": "Founder - Product Manager",
+      "dates": "01/2023 \u2013 Present",
+      "location": "Remote",
+      "bullets": [
+        "Built and deployed an API-driven SaaS platform integrating AI capabilities with structured backend services.",
+        "Designed multi-tenant data models supporting configurable product logic and cost workflows.",
+        "Implemented REST APIs and handled request/response debugging across layers.",
+        "Diagnosed production issues across frontend and backend systems.",
+        "Owned product lifecycle from concept to beta launch.",
+        "Defined roadmap priorities balancing feasibility and user value.",
+        "Designed guardrails to reduce hallucination risk in AI-generated outputs.",
+        "Structured analytics thinking to evaluate operational efficiency.",
+        "Designed pricing and cost simulation tools to evaluate margin before launch.",
+        "Built reusable React/TypeScript frontend components.",
+        "Managed cloud configuration using AWS.",
+        "Designed structured workflow engine for multi-step guided experiences.",
+        "Collaborated with distributed developers using milestone-based execution.",
+        "Improved system reliability through structured logging and issue tracing."
+      ]
+    },
+    {
+      "company": "Rendez-vous French Pastry",
+      "title": "Bakery Owner",
+      "dates": "03/2021 \u2013 12/2022",
+      "location": "California, USA",
+      "bullets": [
+        "Founded and operated a French pastry bakery managing daily production, procurement, and operational workflows.",
+        "Designed daily production planning balancing demand variability, labor capacity, and ingredient constraints.",
+        "Managed end-to-end inventory forecasting and supplier coordination to prevent stockouts and waste.",
+        "Implemented cost control practices to maintain margin under fluctuating raw material prices.",
+        "Analyzed product-level profitability to guide pricing and product portfolio decisions.",
+        "Structured operational workflows to reduce manual errors and improve production efficiency.",
+        "Identified limitations of spreadsheet-based planning systems, defining requirements for a scalable SaaS alternative.",
+        "Balanced procurement strategy with demand forecasting to minimize waste and maximize freshness.",
+        "Coordinated team schedules and task assignments to ensure production continuity.",
+        "Maintained quality control standards across high-volume daily production cycles.",
+        "Translated operational pain points into structured system requirements that later informed product development.",
+        "Monitored financial performance metrics including cost of goods sold and gross margin.",
+        "Managed customer demand variability including seasonal spikes and custom orders.",
+        "Improved operational visibility by structuring daily production tracking processes.",
+        "Led small-team operations while maintaining direct involvement in production execution."
+      ]
+    },
+    {
+      "company": "Axway",
+      "title": "Product Expert / Pre-sales",
+      "dates": "10/2014 \u2013 01/2021",
+      "location": "Paris, France",
+      "bullets": [
+        "Led enterprise technical discovery sessions defining integration architecture.",
+        "Deployed integration platforms across on-prem and cloud environments.",
+        "Troubleshot complex production integration failures.",
+        "Acted as technical bridge between customer teams and product teams.",
+        "Translated business requirements into structured implementation plans.",
+        "Delivered workshops and onboarding sessions to accelerate adoption.",
+        "Validated feasibility through proof-of-concept implementations.",
+        "Influenced product roadmap through field insights.",
+        "Provided architectural guidance ensuring secure integrations.",
+        "Managed multi-stakeholder technical discussions.",
+        "Reduced deployment risk through structured validation.",
+        "Documented integration patterns for reuse.",
+        "Configured secure API gateways for enterprise environments.",
+        "Supported enterprise accounts during post-go-live stabilization."
+      ]
+    },
+    {
+      "company": "Sopra Banking Software",
+      "title": "Professional Services Consultant / Pre-sales",
+      "dates": "03/2008 \u2013 09/2014",
+      "location": "Paris, France",
+      "bullets": [
+        "Delivered enterprise banking software implementations in regulated environments.",
+        "Translated regulatory requirements into structured system specifications.",
+        "Collaborated with offshore engineering teams to deliver new product modules.",
+        "Managed multi-timezone rollout validation cycles.",
+        "Diagnosed production defects and proposed remediation plans.",
+        "Aligned implementation plans with customer infrastructure constraints.",
+        "Coordinated between business stakeholders and engineering teams.",
+        "Supported UAT cycles and validation testing phases.",
+        "Delivered documentation supporting long-term system maintenance.",
+        "Ensured deployment compliance with financial regulatory requirements.",
+        "Contributed to implementation of a core Payment Engine handling regulated financial transaction workflows.",
+        "Worked on highly regulated payment processing flows requiring strict validation and compliance alignment.",
+        "Aligned system configuration with regulatory and audit constraints in banking environments.",
+        "Supported deployment of mission-critical transaction workflows with zero-tolerance error expectations."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Tailor \u2013 RAG-Based Resume Optimization Engine",
+      "bullets": [
+        "Designed a Retrieval-Augmented Generation (RAG) system to tailor resumes based on job descriptions.",
+        "Implemented TF-IDF and similarity scoring to evaluate job fit and compute probability of success.",
+        "Built structured master resume database enabling dynamic bullet selection by semantic alignment.",
+        "Implemented vector-based similarity logic to match job requirements against experience corpus.",
+        "Designed evaluation layer classifying opportunities as Apply / Maybe / Skip.",
+        "Integrated TypeScript frontend with Python-based resume generation pipeline.",
+        "Automated PDF resume generation using structured content transformation.",
+        "Implemented keyword gap detection to identify missing skills from job descriptions."
+      ]
+    },
+    {
+      "name": "Bakery Operations Analysis (Independent Project)",
+      "bullets": [
+        "Conducted structured analysis of production, ingredient costs, and margin variability within a small-scale bakery operation.",
+        "Modeled cost-of-goods and labor impact to identify inefficiencies in spreadsheet-based planning.",
+        "Identified operational bottlenecks leading to margin leakage and manual planning risk.",
+        "Translated operational findings into system-level requirements for a SaaS production planning platform.",
+        "Used data-driven insights to define product roadmap for Jucosa bakery management platform."
+      ]
+    }
+  ],
+  "adaptive": {
+    "headline": "",
+    "summary": "",
+    "skills": []
+  }
+}
